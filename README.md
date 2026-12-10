@@ -32,3 +32,8 @@ bankr-lavbnkr/
 
 Read `references/contracts.md` and compare the receipt source hash with the one in the file. If they differ,
 stop: the deployment is not the one this skill was written against.
+
+
+---
+
+Official catalog submission: [BankrBot/skills#918](https://github.com/BankrBot/skills/pull/918)
