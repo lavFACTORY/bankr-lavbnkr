@@ -7,10 +7,11 @@ cooldown, close, and reading the on-chain card.
 
 ```
 bankr-lavbnkr/
-  SKILL.md                 what the skill is, when it triggers, the hard rules
-  references/contracts.md  addresses, ABIs, selectors, verification hashes
-  references/flows.md      calldata for every action, in order
-  references/pitfalls.md   what breaks in practice
+  SKILL.md                    what the skill is, when it triggers, the hard rules
+  references/contracts.md     addresses, ABIs, selectors, verification hashes
+  references/flows.md         calldata for every action, in order
+  references/pitfalls.md      what breaks in practice
+  references/verification.md  on-chain walkthrough of receipt #3 from mint to burn
 ```
 
 ## Why this is useful to the Bankr ecosystem
